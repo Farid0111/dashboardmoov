@@ -1,0 +1,76 @@
+:root {
+  /* Moov Famille — orange / ambre principal */
+  --moov-primary: #e85d04;
+  --moov-primary-hover: #d35400;
+  --moov-primary-light: rgba(232, 93, 4, 0.12);
+  --moov-accent: #0d9488;
+  --moov-accent-light: rgba(13, 148, 136, 0.12);
+  /* Fond dashboard */
+  --bg-base: #0f1419;
+  --bg-card: #1a2332;
+  --bg-elevated: #243044;
+  /* Texte */
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  /* Bordures */
+  --border: #334155;
+  --border-light: #475569;
+  /* Utilitaires */
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --error: #ef4444;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--moov-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--moov-primary-hover);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.loading-message {
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
